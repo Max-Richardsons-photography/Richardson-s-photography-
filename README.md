@@ -21,6 +21,6 @@ Currently, I am devoted to furthering my skill development in advanced editing t
 ## Contact Information
 Feel free to reach out for collaborations or inquiries:
 - Email: maxprichardson007@gmail.com  
-- Instagram: [@maxprichardson](https://www.instagram.com/maxprichardson)
+- Instagram: [@max_photography2025](https://www.instagram.com/max_photography2025)
 
 Thank you for visiting my page!
